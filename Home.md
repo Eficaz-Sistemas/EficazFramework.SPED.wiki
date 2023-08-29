@@ -95,4 +95,4 @@ await escrituracao.EscreveArquivo(System.IO.File.Create(@"C:\SPED\SPED-EFD-ICMS-
    
  ## Contribuições
    - Ficaremos felizes por receber contribuições visando enriquecer a qualidade do projeto, além de manter os schemas das escriturações sempre atualizado com os layouts definidos pelos agentes reguladores.
-   - Por gentileza solicitamos a leitura das [Diretrizes de Contribuição](Wiki/Contribuicoes.md) antes de iniciar.
+   - Por gentileza solicitamos a leitura das [Diretrizes de Contribuição](https://github.com/Eficaz-Sistemas/EficazFramework.SPED/wiki/Contribuições) antes de iniciar.
